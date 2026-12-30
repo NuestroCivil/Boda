@@ -1,249 +1,326 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ludmila & Franco — Nos casamos</title>
-<link rel="stylesheet" href="css/style.css">
-<meta name="description" content="Invitación de boda de Ludmila & Franco — 6 de noviembre de 2026, Tigre.">
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;700&family=Great+Vibes&display=swap');
-:root{--cream:#f7f0e8;--ink:#22231f;--olive:#777c52;--line:#c9c0b4}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:radial-gradient(#777 0.6px,transparent .6px);background-size:6px 6px}
-nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:center;gap:22px;padding:15px;background:#f7f0e8dd;backdrop-filter:blur(10px);border-bottom:1px solid #d8d0c6}
-nav a{color:var(--ink);text-decoration:none;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:90px 20px 50px}
-.hero-inner{max-width:900px}
-.kicker{letter-spacing:.35em;text-transform:uppercase;font-size:13px}
-h1{font-family:"Great Vibes",cursive;font-size:clamp(70px,13vw,150px);font-weight:400;margin:12px 0;color:#181914}
-.subtitle{font-family:"Cormorant Garamond",serif;font-size:clamp(24px,4vw,38px);font-style:italic}
-.date{display:inline-block;margin:25px 0;padding:12px 28px;border:1px solid #aaa195;letter-spacing:.16em;font-size:14px}
-.heart{font-size:34px;color:var(--olive);margin:8px}
-.cta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lucas & Kathleen | Casamiento Civil</title>
 
-section{padding:90px 20px;max-width:1000px;margin:auto}
-h2{font-family:"Cormorant Garamond",serif;font-size:48px;font-weight:500;text-align:center;margin:0 0 35px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
-.card{background:#fff9f2cc;border:1px solid var(--line);padding:30px;border-radius:4px;box-shadow:0 10px 30px #4a3d2010}
-.card h3{font-family:"Cormorant Garamond",serif;font-size:28px;margin:0 0 12px}
-.center{text-align:center}
-.menu{columns:2;column-gap:45px}
-.menu div{break-inside:avoid;margin-bottom:20px}
-.menu strong{display:block;margin-bottom:7px}
-.price{font-family:"Cormorant Garamond",serif;font-size:30px;text-align:center;padding:20px;border:1px solid var(--line);margin:30px auto;max-width:440px}
-.photo{max-width:430px;width:100%;display:block;margin:auto;border:10px solid #fff;box-shadow:0 20px 45px #0002}
-.timeline{display:flex;align-items:center;justify-content:center;gap:12px;margin:30px 0}.dot{width:9px;height:9px;border-radius:50%;background:var(--olive)}
-footer{text-align:center;padding:60px 20px 90px;font-family:"Cormorant Garamond",serif;font-size:24px}
-.music{position:fixed;right:18px;bottom:18px;z-index:20;background:var(--ink);color:white;border:0;box-shadow:0 8px 25px #0003}
-.modal{display:none;position:fixed;inset:0;background:#1118;z-index:30;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}
-.modal-box{background:var(--cream);max-width:500px;width:100%;padding:35px;border-radius:12px}.modal-box h3{font-family:"Cormorant Garamond";font-size:34px;margin-top:0}
-@media(max-width:600px){nav{gap:10px}nav a{font-size:9px}.menu{columns:1}section{padding:70px 18px}}
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: #e9edf2;
+  padding: 30px 15px;
+  color: #102b50;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.invitacion {
+  max-width: 650px;
+  margin: auto;
+  background: #fff;
+  border: 2px solid #142e52;
+  outline: 1px solid #a9afb8;
+  outline-offset: -9px;
+  padding: 55px 35px;
+  text-align: center;
+  box-shadow: 0 10px 35px #00000018;
+}
+
+.decoracion {
+  font-size: 30px;
+  color: #a8b4c3;
+  margin: 15px 0;
+}
+
+.frase {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 21px;
+  line-height: 1.6;
+}
+
+.introduccion {
+  margin: 30px 0 15px;
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  line-height: 1.7;
+}
+
+.civil {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(48px, 10vw, 75px);
+  margin: 15px 0;
+}
+
+.nombres {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(48px, 11vw, 76px);
+  margin: 10px 0 25px;
+}
+
+.foto-marco {
+  width: 230px;
+  height: 270px;
+  margin: 25px auto;
+  padding: 8px;
+  border: 2px solid #aeb7c3;
+  outline: 1px solid #142e52;
+  outline-offset: 4px;
+  background: #f3f5f8;
+}
+
+.foto-marco img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.detalles {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+  margin: 35px 0;
+}
+
+.detalle {
+  padding: 12px 5px;
+  border-right: 1px solid #aeb7c3;
+}
+
+.detalle:last-child {
+  border-right: none;
+}
+
+.icono {
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+.detalle p {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.presencia {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 20px;
+  line-height: 1.7;
+  margin-top: 25px;
+}
+
+/* CONFIRMACION */
+
+.confirmacion {
+  margin-top: 35px;
+  padding: 25px 15px;
+  border-top: 1px solid #aeb7c3;
+  border-bottom: 1px solid #aeb7c3;
+}
+
+.confirmacion h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.confirmacion p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.fecha-limite {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px !important;
+  margin: 15px 0 22px;
+}
+
+.botones {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.boton-wsp {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  padding: 14px 18px;
+  border-radius: 30px;
+  background: #142e52;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.boton-wsp:hover {
+  background: #526b8a;
+  transform: translateY(-2px);
+}
+
+.pie {
+  margin-top: 25px;
+  color: #8c98a8;
+  font-size: 22px;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 12px 8px;
+  }
+
+  .invitacion {
+    padding: 40px 17px;
+  }
+
+  .frase {
+    font-size: 17px;
+  }
+
+  .introduccion {
+    font-size: 16px;
+  }
+
+  .detalles {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .detalle {
+    border-right: none;
+    border-bottom: 1px solid #aeb7c3;
+    padding-bottom: 15px;
+  }
+
+  .detalle:last-child {
+    border-bottom: none;
+  }
+
+  .foto-marco {
+    width: 200px;
+    height: 240px;
+  }
+}
 </style>
 </head>
+
 <body>
-<nav>
-<a class="scroll-link" href="#historia">Nosotros</a><a class="scroll-link" href="#evento">Evento</a><a class="scroll-link" href="#menu">Menú</a><a class="scroll-link" href="#confirmar">Confirmar</a>
-</nav>
 
-<header class="hero">
-<div class="hero-inner">
-<div class="kicker">Nos casamos</div>
-<p class="kicker">Reproducí la música y acompañanos...</p>
-<audio controls>
-    <source src="boda.mp3" type="audio/mpeg">
-    Tu navegador no soporta el elemento de audio.
+<main class="invitacion">
+  <audio controls>
+    <source src="music.mp3" type="audio/mpeg">
 </audio>
-<div class="heart">♡</div>
-<h1>Ludmila &amp; Franco</h1>
-<p class="subtitle">Después de tanto soñar este momento, queremos compartirlo con las personas más importantes de nuestra vida.</p>
-<div class="date">VIERNES 6 DE NOVIEMBRE DE 2026</div>
-<div class="cta">
-<a class="button primary" href="#evento">Ver detalles</a>
-</div>
-</div>
-</header>
 
-<section id="historia">
-<h2>Un día para recordar</h2>
-<div class="container"><img class="photo" src="img/Nosotros.webp" alt="Ludmila & Franco"></div>
+  <div class="decoracion">✧ ❀ ✧</div>
 
-</section>
+  <p class="frase">
+    "El amor es el comienzo<br>
+    de una nueva historia..."
+  </p>
 
-<section id="evento">
-<h2>La celebración</h2>
-<div class="grid">
-    <div class="card center"><h3>Ceremonia</h3><p><b>Registro civil de islas</b></p><p>Lavalle 733<br>Tigre<br>Provincia de Buenos Aires</p><h3>Horario: 10:00</h3><a class="button primary" target="_blank" href="https://maps.app.goo.gl/2zyqVH482oCN7an66">Cómo llegar</a></div>
-<div class="card center"><h3>Almuerzo</h3><p><b>Restaurante</b></p><p>Lavalle 167<br>Tigre<br>Provincia de Buenos Aires</p><a class="button primary" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Lavalle+167+Tigre+Buenos+Aires">Cómo llegar</a></div>
-<div class="card center"><h3>Dress code</h3><p>
-      Para que nuestro día se vea armonioso en fotos,<br>
-      <strong>les pedimos evitar el blanco, crudo, marfil y tonos muy claros.</strong><br>
-      Están reservados para los novios.
+  <div class="decoracion">♡</div>
+
+  <p class="introduccion">
+    Nos emociona compartir con ustedes
+    este momento tan especial, por eso queremos
+    que nos acompañen en nuestro
+  </p>
+
+  <h1 class="civil">Casamiento Civil</h1>
+
+  <div class="decoracion">♡</div>
+
+  <h2 class="nombres">Lucas y Kathleen</h2>
+
+  <div class="foto-marco">
+    <img src="foto.jpeg"
+         alt="Fotografía de Lucas y Kathleen">
+  </div>
+
+  <section class="detalles">
+
+    <div class="detalle">
+      <div class="icono">♡</div>
+      <p>
+        Viernes<br>
+        26 de Febrero<br>
+        de 2027
+      </p>
+    </div>
+
+    <div class="detalle">
+      <div class="icono">◷</div>
+      <p>11:30 hs.</p>
+    </div>
+
+    <div class="detalle">
+      <div class="icono">⌖</div>
+      <p>
+        Santa Rita 1417<br>
+        Manuel Alberti
+      </p>
+    </div>
+
+  </section>
+
+  <p class="presencia">
+    Será un placer contar con su presencia
+    en este gran día.
+  </p>
+
+  <!-- CONFIRMACION DE ASISTENCIA -->
+
+  <section class="confirmacion">
+
+    <h3>¡Confirmá tu asistencia!</h3>
+
+    <p>
+      Para nosotros es muy importante
+      saber si vas a acompañarnos.
+      Te pedimos que confirmes antes de:
     </p>
-</div>
 
-<div class="card center"><h3>Hombres</h3>
-    <div class="color-grid">
-        <div class="color-item">
-          <span class="color-circle navy"></span>
-          <span>AZUL<br>MARINO</span>
-        </div>
+    <p class="fecha-limite">
+      <strong>30 de Enero de 2027</strong>
+    </p>
 
-        <div class="color-item">
-          <span class="color-circle petrol"></span>
-          <span>AZUL<br>PETRÓLEO</span>
-        </div>
+    <div class="botones">
 
-        <div class="color-item">
-          <span class="color-circle graphite"></span>
-          <span>GRIS<br>GRAFITO</span>
-        </div>
-        </div>
-    
- <div class="color-grid">
-        <div class="color-item">
-          <span class="color-circle olive"></span>
-          <span>VERDE<br>OLIVA</span>
-        </div>
+      <!-- WHATSAPP DE LUCAS -->
+      <a class="boton-wsp"
+         href="https://wa.link/gfrm31"
+         target="_blank">
+        Confirmar con Lucas
+      </a>
 
-        <div class="color-item">
-          <span class="color-circle chocolate"></span>
-          <span>MARRÓN<br>CHOCOLATE</span>
-        </div>
+      <!-- WHATSAPP DE KATHLEEN -->
+      <a class="boton-wsp"
+         href="https://wa.me/549XXXXXXXXXX?text=Hola%20Kathleen!%20Confirmo%20mi%20asistencia%20al%20casamiento."
+         target="_blank">
+        Confirmar con Kathleen
+      </a>
 
-        <div class="color-item">
-          <span class="color-circle toasted"></span>
-          <span>BEIGE<br>TOSTADO</span>
-        </div>
-        </div>
-<div class="color-grid">
-        <div class="color-item">
-          <span class="color-circle rust"></span>
-          <span>TERRACOTA</span>
-        </div>
-
-        <div class="color-item">
-          <span class="color-circle burgundy"></span>
-          <span>BORDÓ</span>
-        </div>
-        </div>
-        </div>
-
-        <div class="card center mujeres"><h3>Mujeres</h3>
-     <div class="color-grid">
-        <div class="color-item">
-          <span class="color-circle pink"></span>
-          <span>ROSA<br>FUCSIA</span>
-        </div>
-        <div class="color-item">
-          <span class="color-circle lilac"></span>
-          <span>LILA</span>
-        </div>
-        <div class="color-item">
-          <span class="color-circle lavender"></span>
-          <span>LAVANDA</span>
-        </div>
     </div>
 
-    <div class="color-grid">
-        <div class="color-item">
-          <span class="color-circle steel-blue"></span>
-          <span>AZUL<br>ACERO</span>
-        </div>
+  </section>
 
-        <div class="color-item">
-          <span class="color-circle emerald"></span>
-          <span>VERDE<br>ESMERALDA</span>
-        </div>
+  <div class="pie">♡ ✧ ♡</div>
 
-        <div class="color-item">
-          <span class="color-circle sage"></span>
-          <span>VERDE<br>SALVIA</span>
-        </div>
-    </div>
+</main>
 
-    <div class="color-grid">
-        <div class="color-item">
-          <span class="color-circle turquoise"></span>
-          <span>TURQUESA</span>
-        </div>
-
-        <div class="color-item">
-          <span class="color-circle coral"></span>
-          <span>CORAL</span>
-        </div>
-
-        <div class="color-item">
-          <span class="color-circle mustard"></span>
-          <span>MOSTAZA</span>
-        </div>
-    </div>
-        
-<div class="color-grid">
-        <div class="color-item">
-          <span class="color-circle terracotta"></span>
-          <span>TERRACOTA</span>
-        </div>
-
-        <div class="color-item">
-          <span class="color-circle dark-fuchsia"></span>
-          <span>FUCSIA<br>OSCURO</span>
-        </div>
-
-        <div class="color-item">
-          <span class="color-circle sky-blue"></span>
-          <span>AZUL<br>CIELO</span>
-        </div>
-    </div>
-
-      </div>
-    
-</div>
-<div class="timeline"><div class="dot"></div><span>Tu presencia es el mejor regalo para nosotros</span><div class="dot"></div></div>
-</section>
-
-<section id="menu">
-<h2>Menú <small style="font-family:DM Sans;font-size:15px;font-weight:400">(a cargo del invitado)</small></h2>
-<div class="card menu">
-<div><strong>Empanadas</strong></div>
-<div><strong>Plato principal — a elección</strong>
-• Pollo relleno a la mostaza<br>
-• Filet al roquefort<br>
-• Milanesa napolitana / Fugazzeta<br>
-• Pastas caseras</div>
-<div><strong>Salad libre</strong></div>
-<div><strong>Postre</strong>Helado o flan</div>
-<div><strong>Bebidas libres</strong>Sin alcohol</div>
-</div>
-<div class="price">Precio a confirmar</div>
-</section>
-
-<section id="confirmar">
-<h2>Confirmación</h2>
-<div class="card center">
-<p>Por favor, confirmar asistencia hasta el <b>20 de octubre de 2026</b>.</p>
-<a class="button primary" target="_blank" href="https://wa.link/z14a87">Confirmar por WhatsApp a Ludmila</a>
-<a class="button primary" target="_blank" href="https://wa.link/cmula5">Confirmar por WhatsApp a Franco</a>
-<p>Confirmar a cualquiera de los novios...</p>
-</div>
-</section>
-
-<footer>
-<div>♡</div>
-Ludmila &amp; Franco<br>
-<small>6 · 11 · 2026 · Tigre</small>
-</footer>
-
-
-
-
-</div>
-</div>
-
-<script>
-function openModal(){document.getElementById('modal').classList.add('open')}
-function closeModal(){document.getElementById('modal').classList.remove('open')}
-</script>
 </body>
 </html>
